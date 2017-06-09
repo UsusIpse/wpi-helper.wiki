@@ -1,4 +1,3 @@
-
 ## Expansion of the List Table
 
 _The goal is to provide more searchable fields._
